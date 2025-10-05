@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="" pattern>
+        <!-- enctype="multipart/form-data" file k liye -->
+        <!--select multiple file multiple -->
+        <input type="file" multiple>
+        <br>
+        <div>
+            <!-- helloo... by defult -->
+            <textarea name="write about yorself?" cols="30" rows="10" >helloo...</textarea>
+        </div>
+        <div>
+            <!-- type="image" basically sumbit  -->
+            <input type="image" src="https://www.freeiconspng.com/thumbs/submit-button-png/submit-button-png-4.jpg">
+        </div>
+        <br>
+        <div>
+            <!--size="2"  visibale only 2 -->
+            <!-- multiple= select multiple item -->
+            <select  size="2" multiple>
+                <!-- selected bydefult selected -->
+                <option value="Bmw" selected>Bmw</option>
+                <option value="lambo">lambo</option>
+                <option value="touta">touta</option>
+                <option value="lambo">lambo</option>
+            </select>
+        </div>
+
+        <br>
+        <div>
+            <!--  name="Gendr" name same then select one-->
+            <!-- checked =defult  checked   -->
+            My Gender::  <input type="radio" name="Gendr"  checked>male
+             <input type="radio" name="Gendr" >Female
+             <input type="radio" name="Gendr" >other
+        </div>
+    </form>
+</body>
+</html>

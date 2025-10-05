@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>forms</title>
+  </head>
+  <body>
+    <div>
+      <!-- name="eligible" name same then also multiple select  -->
+      Are you eligible? <input type="checkbox" name="eligible" /> Are you
+      eligible for lone? <input type="checkbox" name="eligible" /> Are you
+      eligible fo votinting? <input type="checkbox" name="eligible" />
+      <br /><br />
+
+      <!-- Data list -->
+      search <input type="text" list="search" />
+      <datalist id="search">
+        <option value="apple"></option>
+        <option value="mango"></option>
+        <option value="orange"></option>
+        <option value="car"></option>
+        <option value="bike"></option>
+      </datalist>
+
+      <input type="submit" value="search" />
+    </div>
+    <br />
+
+    <!-- lable -->
+    <div>
+      <label for="fnam">First name</label>
+      <input type="text" name="first_name" id="fnam" />
+    </div>
+    <br />
+    <div>
+      <input type="submit" />
+    </div>
+  </body>
+</html>
